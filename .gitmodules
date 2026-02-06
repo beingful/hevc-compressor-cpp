@@ -1,0 +1,6 @@
+[submodule "image-compressor/src/libde265"]
+	path = image-compressor/src/libde265
+	url = https://github.com/strukturag/libde265.git
+[submodule "image-compressor/src/x265"]
+	path = image-compressor/src/x265
+	url = https://bitbucket.org/multicoreware/x265_git.git
